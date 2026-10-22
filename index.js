@@ -16,9 +16,6 @@ import { readdir, stat } from "fs/promises";
 dotenv.config();
 
 // Değişkenlerin yüklendiğini doğrulamak için log ekleyin
-console.log("DISCORD_TOKEN:", process.env.DISCORD_TOKEN);
-console.log("CLIENT_ID:", process.env.CLIENT_ID);
-console.log("GUILD_ID:", process.env.GUILD_ID);
 
 // __dirname'i tanımlama
 const __filename = fileURLToPath(import.meta.url);
